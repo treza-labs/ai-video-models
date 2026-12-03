@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-02: 29 video models and 69 image models.
+Updated 2026-12-03: 28 video models and 69 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -25,7 +25,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Seedance 2.0 Mini | ByteDance | 4 to 15 s | 21:9 to 9:21 (7) | 720p | Yes | First frame, references | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/seedance-2-0-mini) |
 | Seedance 2.5 | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p, max 1080p | Yes | First + last frame, references | $1.64 | $3.29 | $0.329 | [Try](https://www.trezalabs.com/models/seedance-2-5) |
 | Seedance 2.5 Flash | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p | Yes | First + last frame, references | $1.07 | $2.14 | $0.214 | [Try](https://www.trezalabs.com/models/seedance-2-5-flash) |
-| Gemini Omni 1.1 Flash | Google | 3 to 10 s | 16:9, 9:16 | 720p, max 4K | Always on | First + last frame, references | $0.71 | $1.43 | $0.143 | [Try](https://www.trezalabs.com/models/gemini-omni-1-1-flash) |
+| Gemini Omni 1.1 Flash | Google | 3 to 10 s | 16:9, 9:16 | 720p, max 4K | Always on | First + last frame, references | $0.49 | $0.98 | $0.098 | [Try](https://www.trezalabs.com/models/gemini-omni-1-1-flash) |
 | Gemini Omni 1.2 Flash | Google | 3 to 15 s | 16:9, 9:16 | 720p, max 4K | Always on | First + last frame, references | $0.49 | $0.98 | $0.098 | [Try](https://www.trezalabs.com/models/gemini-omni-1-2-flash) |
 | Veo 3.1 | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $3.36 (6 s) | $4.48 (8 s) | $0.560 | [Try](https://www.trezalabs.com/models/veo-3-1) |
 | Veo 3.1 Fast | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $0.84 (6 s) | $1.12 (8 s) | $0.140 | [Try](https://www.trezalabs.com/models/veo-3-1-fast) |
@@ -33,7 +33,6 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | HeyGen Video | HeyGen | 5 to 30 s | 21:9 to 9:16 (6) | 768p, max 2K | No | First frame, references | $0.35 | $0.70 | $0.070 | [Try](https://www.trezalabs.com/models/heygen-video) |
 | Kling 4.0 | Kuaishou | 3 to 30 s | 21:9 to 9:16 (4) | 720p, max 1080p | No | First + last frame | $1.10 | $2.20 | $0.220 | [Try](https://www.trezalabs.com/models/kling-4-0) |
 | Kling 4.0 Flash | Kuaishou | 3 to 20 s | 21:9 to 9:16 (4) | 720p | No | First frame | $0.66 | $1.32 | $0.132 | [Try](https://www.trezalabs.com/models/kling-4-0-flash) |
-| Kling Video O1 | Kuaishou | 5, 10 s | 16:9, 1:1, 9:16 | 720p | Yes | First + last frame | $0.78 | $1.57 | $0.157 | [Try](https://www.trezalabs.com/models/kling-video-o1) |
 | LTX-2.3 Fast | Lightricks | 6 to 20 s, every 2 | 16:9, 9:16 | 1080p, max 4K | Yes | First + last frame | $0.50 (6 s) | $0.84 | $0.084 | [Try](https://www.trezalabs.com/models/ltx-2-3-fast) |
 | LTX-2.5 Fast | Lightricks | 6 to 20 s, every 2 | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $0.76 (6 s) | $1.26 | $0.126 | [Try](https://www.trezalabs.com/models/ltx-2-5-fast) |
 | Hailuo 2.3 | MiniMax | 6, 10 s | 16:9 | 1080p | No | First frame | $0.76 (6 s) | $1.26 | $0.126 | [Try](https://www.trezalabs.com/models/hailuo-2-3) |
