@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-03: 28 video models and 69 image models.
+Updated 2026-12-04: 28 video models and 71 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -30,7 +30,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Veo 3.1 | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $3.36 (6 s) | $4.48 (8 s) | $0.560 | [Try](https://www.trezalabs.com/models/veo-3-1) |
 | Veo 3.1 Fast | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $0.84 (6 s) | $1.12 (8 s) | $0.140 | [Try](https://www.trezalabs.com/models/veo-3-1-fast) |
 | Veo 3.1 Lite | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 1080p | Yes | First + last frame | $0.42 (6 s) | $0.56 (8 s) | $0.070 | [Try](https://www.trezalabs.com/models/veo-3-1-lite) |
-| HeyGen Video | HeyGen | 5 to 30 s | 21:9 to 9:16 (6) | 768p, max 2K | No | First frame, references | $0.35 | $0.70 | $0.070 | [Try](https://www.trezalabs.com/models/heygen-video) |
+| HeyGen Video | HeyGen | 5 to 30 s | 21:9 to 9:16 (6) | 768p, max 2K | Not listed | First frame, references | $0.35 | $0.70 | $0.070 | [Try](https://www.trezalabs.com/models/heygen-video) |
 | Kling 4.0 | Kuaishou | 3 to 30 s | 21:9 to 9:16 (4) | 720p, max 1080p | No | First + last frame | $1.10 | $2.20 | $0.220 | [Try](https://www.trezalabs.com/models/kling-4-0) |
 | Kling 4.0 Flash | Kuaishou | 3 to 20 s | 21:9 to 9:16 (4) | 720p | No | First frame | $0.66 | $1.32 | $0.132 | [Try](https://www.trezalabs.com/models/kling-4-0-flash) |
 | LTX-2.3 Fast | Lightricks | 6 to 20 s, every 2 | 16:9, 9:16 | 1080p, max 4K | Yes | First + last frame | $0.50 (6 s) | $0.84 | $0.084 | [Try](https://www.trezalabs.com/models/ltx-2-3-fast) |
@@ -40,8 +40,8 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Hailuo 3 Max | MiniMax | 5 to 15 s | 21:9 to 9:16 (6) | 768p | No | First + last frame | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/hailuo-3-max) |
 | Runway Gen-4.5 | Runway | 2 to 10 s | 16:9, 9:16 | 720p | No | First frame | $0.84 | $1.68 | $0.168 | [Try](https://www.trezalabs.com/models/runway-gen-4-5) |
 | Mischief 1 | TBC | 3, 5 s | 16:9 | 480p, max 720p | No | Required: first frame | $0.03 | $0.03 (5 s) | $0.007 | [Try](https://www.trezalabs.com/models/mischief-1) |
-| Grok Imagine | xAI | 1 to 15 s | 16:9 to 9:16 (7) | 480p, max 720p | Not listed | First frame, references | $0.35 | $0.70 | $0.070 | [Try](https://www.trezalabs.com/models/grok-imagine) |
-| Grok Imagine 1.5 | xAI | 1 to 15 s | 5:2 to 9:16 (9) | 480p, max 1080p | Yes | First frame, references | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/grok-imagine-1-5) |
+| Grok Imagine | xAI | 1 to 15 s | 5:2 to 9:16 (9) | 480p, max 720p | Not listed | First frame, references | $0.35 | $0.70 | $0.070 | [Try](https://www.trezalabs.com/models/grok-imagine) |
+| Grok Imagine 1.5 | xAI | 1 to 15 s | 5:2 to 9:16 (9) | 480p, max 1080p | Yes | First + last frame, references | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/grok-imagine-1-5) |
 | Grok Imagine 1.5 Lite | xAI | 1 to 15 s | 5:2 to 9:16 (9) | 480p, max 1080p | Yes | First frame | $0.14 | $0.28 | $0.028 | [Try](https://www.trezalabs.com/models/grok-imagine-1-5-lite) |
 <!-- video-models:end -->
 
@@ -53,6 +53,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Model | Vendor | Aspect ratios | Max size | Reference images | Per image | Range by setting | Link |
 | --- | --- | --- | --- | --- | --: | --: | --- |
 | FLUX 3 Image Klein | Black Forest Labs | 21:9 to 9:21 (15), auto | 4K | Up to 10 | $0.01 | $0.01 to $0.05 | [Try](https://www.trezalabs.com/models/flux-3-image-klein) |
+| FLUX 3.1 Image | Black Forest Labs | 21:9 to 9:21 (15), auto | 4K | Up to 10 | $0.02 | $0.02 to $0.20 | [Try](https://www.trezalabs.com/models/flux-3-1-image) |
 | FLUX.2 Flex | Black Forest Labs | 21:9 to 9:16 (8), auto | — | Up to 8 | $0.28 | $0.14 to $0.28 | [Try](https://www.trezalabs.com/models/flux-2-flex) |
 | FLUX.2 Klein 4B | Black Forest Labs | 21:9 to 9:16 (8), auto | — | Up to 4 | $0.02 | — | [Try](https://www.trezalabs.com/models/flux-2-klein) |
 | FLUX.2 Max | Black Forest Labs | 21:9 to 9:16 (8), auto | — | Up to 8 | $0.22 | $0.14 to $0.22 | [Try](https://www.trezalabs.com/models/flux-2-max) |
@@ -96,6 +97,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Qwen Image 2.1 Turbo | Qwen | 4:1 to 1:4 (15) | 2K | Up to 10 | $0.03 | — | — |
 | Qwen Image 3 | Qwen | 4:1 to 1:4 (13) | 2K | Up to 3 | $0.04 | — | [Try](https://www.trezalabs.com/models/qwen-image-3) |
 | Qwen Image 3 Pro | Qwen | 4:1 to 1:4 (13) | 2K | Up to 3 | $0.11 | $0.06 to $0.11 | — |
+| Recraft V2 | Recraft | 2:1 to 1:2 (11), auto | — | No | $0.03 | — | [Try](https://www.trezalabs.com/models/recraft-v2) |
 | Recraft V3 | Recraft | 2:1 to 1:2 (11), auto | — | Up to 1 | $0.06 | — | — |
 | Recraft V4 | Recraft | 2:1 to 1:2 (11), auto | — | Up to 1 | $0.06 | — | — |
 | Recraft V4 Pro | Recraft | 2:1 to 1:2 (11), auto | — | Up to 1 | $0.35 | — | — |
