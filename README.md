@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-08: 30 video models and 71 image models.
+Updated 2026-12-09: 30 video models and 72 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -15,8 +15,8 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 <!-- video-models:start -->
 | Model | Vendor | Lengths | Aspect ratios | Resolution | Audio | Image input | 5 s | 10 s | Per second | Link |
 | --- | --- | --- | --- | --- | --- | --- | --: | --: | --: | --- |
-| HappyHorse 1.0 | Alibaba | 3 to 15 s | 21:9 to 9:21 (7) | 1080p | Not listed | First frame, references | $1.19 | $2.38 | $0.238, 5 s min | — |
-| HappyHorse 1.1 | Alibaba | 3 to 15 s | 21:9 to 9:21 (7) | 1080p | Always on | First frame, references | $0.91 | $1.82 | $0.182, 5 s min | [Try](https://www.trezalabs.com/models/happyhorse-1-1) |
+| HappyHorse 1.0 | Alibaba | 3 to 15 s | 21:9 to 9:21 (7) | 1080p | Yes | First frame, references | $1.19 | $2.38 | $0.238, 5 s min | — |
+| HappyHorse 1.1 | Alibaba | 3 to 15 s | 21:9 to 9:21 (7) | 1080p | Yes | First frame, references | $0.91 | $1.82 | $0.182, 5 s min | [Try](https://www.trezalabs.com/models/happyhorse-1-1) |
 | HappyWan | Alibaba | 2 to 45 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame, references | $1.40 | $2.80 | $0.280 | [Try](https://www.trezalabs.com/models/happywan) |
 | HappyWan Prime | Alibaba | 2 to 45 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame, references | $1.96 | $3.92 | $0.392 | — |
 | Wan 3.0 | Alibaba | 2 to 30 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame | $1.40 | $2.80 | $0.280 | [Try](https://www.trezalabs.com/models/wan-3-0) |
@@ -32,7 +32,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Veo 3.1 | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $3.36 (6 s) | $4.48 (8 s) | $0.560 | [Try](https://www.trezalabs.com/models/veo-3-1) |
 | Veo 3.1 Fast | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $0.84 (6 s) | $1.12 (8 s) | $0.140 | [Try](https://www.trezalabs.com/models/veo-3-1-fast) |
 | Veo 3.1 Lite | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 1080p | Yes | First + last frame | $0.42 (6 s) | $0.56 (8 s) | $0.070 | [Try](https://www.trezalabs.com/models/veo-3-1-lite) |
-| HeyGen Video | HeyGen | 5 to 30 s | 21:9 to 9:16 (6) | 768p, max 2K | Not listed | First frame, references | $0.35 | $0.70 | $0.070 | [Try](https://www.trezalabs.com/models/heygen-video) |
+| HeyGen Video | HeyGen | 5 to 30 s | 21:9 to 9:16 (6) | 768p, max 2K | Yes | First frame, references | $0.35 | $0.70 | $0.070 | [Try](https://www.trezalabs.com/models/heygen-video) |
 | Kling 4.0 | Kuaishou | 3 to 30 s | 21:9 to 9:16 (4) | 720p, max 1080p | No | First + last frame | $1.10 | $2.20 | $0.220 | [Try](https://www.trezalabs.com/models/kling-4-0) |
 | Kling 4.0 Flash | Kuaishou | 3 to 20 s | 21:9 to 9:16 (4) | 720p | No | First frame | $0.66 | $1.32 | $0.132 | [Try](https://www.trezalabs.com/models/kling-4-0-flash) |
 | LTX-2.3 Fast | Lightricks | 6 to 20 s, every 2 | 16:9, 9:16 | 1080p, max 4K | Yes | First + last frame | $0.50 (6 s) | $0.84 | $0.084 | [Try](https://www.trezalabs.com/models/ltx-2-3-fast) |
@@ -71,6 +71,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Nano Banana 2 (Gemini 3.1 Flash Image) | Google | 8:1 to 1:8 (14) | 4K | Up to 14 | $0.10 | $0.06 to $0.22 | [Try](https://www.trezalabs.com/models/gemini-3-1-flash-image) |
 | Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) | Google | 8:1 to 1:8 (14) | 1K | Up to 14 | $0.05 | — | — |
 | Nano Banana 2.1 | Google | 8:1 to 1:8 (14) | 4K | Up to 14 | $0.05 | $0.05 to $0.16 | [Try](https://www.trezalabs.com/models/nano-banana-2-1) |
+| Nano Banana 3 | Google | 8:1 to 1:8 (14) | 4K | Up to 14 | $0.05 | $0.05 to $0.16 | [Try](https://www.trezalabs.com/models/nano-banana-3) |
 | Nano Banana Pro (Gemini 3 Pro Image Preview) | Google | 21:9 to 9:16 (10) | 2K | Up to 14 | $0.20 | — | — |
 | Nano Banana Pro (Gemini 3 Pro Image) | Google | 21:9 to 9:16 (10) | 2K | Up to 14 | $0.20 | — | [Try](https://www.trezalabs.com/models/nano-banana-pro) |
 | Krea 2 Large | Krea | 2.35:1 to 9:16 (9) | 1K | Up to 1 | $0.08 | — | [Try](https://www.trezalabs.com/models/krea-2) |

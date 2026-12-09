@@ -1,11 +1,11 @@
 {
   "kind": "image",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "currency": "USD",
   "source": "https://www.trezalabs.com/models",
   "license": "CC-BY-4.0",
   "schema": "https://raw.githubusercontent.com/treza-labs/ai-video-models/main/data/schema.json",
-  "count": 71,
+  "count": 72,
   "models": [
     {
       "id": "flux-3-image-klein",
@@ -437,6 +437,33 @@
       "name": "Nano Banana 2.1",
       "vendor": "Google",
       "treza_page": "https://www.trezalabs.com/models/nano-banana-2-1",
+      "aspect_ratios": ["8:1", "4:1", "21:9", "16:9", "3:2", "4:3", "5:4", "1:1", "4:5", "3:4", "2:3", "9:16", "1:4", "1:8"],
+      "aspect_ratio_auto": false,
+      "resolutions": ["1K", "2K", "4K"],
+      "max_resolution": "4K",
+      "quality_options": [],
+      "text_to_image": true,
+      "reference_images": true,
+      "max_reference_images": 14,
+      "transparent_background": false,
+      "price": {
+        "per_image": 0.05,
+        "by_resolution": {
+          "1K": 0.05,
+          "2K": 0.07,
+          "4K": 0.16
+        },
+        "by_quality": null,
+        "by_aspect_ratio": null,
+        "per_reference_image": 0.003
+      },
+      "shuts_down_on": null
+    },
+    {
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "vendor": "Google",
+      "treza_page": "https://www.trezalabs.com/models/nano-banana-3",
       "aspect_ratios": ["8:1", "4:1", "21:9", "16:9", "3:2", "4:3", "5:4", "1:1", "4:5", "3:4", "2:3", "9:16", "1:4", "1:8"],
       "aspect_ratio_auto": false,
       "resolutions": ["1K", "2K", "4K"],
