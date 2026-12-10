@@ -1,6 +1,6 @@
 {
   "kind": "image",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "currency": "USD",
   "source": "https://www.trezalabs.com/models",
   "license": "CC-BY-4.0",
@@ -472,7 +472,7 @@
       "text_to_image": true,
       "reference_images": true,
       "max_reference_images": 14,
-      "transparent_background": false,
+      "transparent_background": true,
       "price": {
         "per_image": 0.05,
         "by_resolution": {

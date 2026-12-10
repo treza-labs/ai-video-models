@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-09: 30 video models and 72 image models.
+Updated 2026-12-10: 31 video models and 72 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -21,6 +21,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | HappyWan Prime | Alibaba | 2 to 45 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame, references | $1.96 | $3.92 | $0.392 | — |
 | Wan 3.0 | Alibaba | 2 to 30 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame | $1.40 | $2.80 | $0.280 | [Try](https://www.trezalabs.com/models/wan-3-0) |
 | Wan 3.0 Prime | Alibaba | 2 to 30 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame | $1.96 | $3.92 | $0.392, 5 s min | — |
+| FLUX 3.1 Video | Black Forest Labs | 5 to 20 s | 21:9 to 9:21 (8) | 720p, max 4K | Yes | First frame, references | $0.91 | $1.82 | $0.182 | [Try](https://www.trezalabs.com/models/flux-3-1-video) |
 | FLUX.3 Video | Black Forest Labs | 5 to 20 s | 21:9 to 9:21 (8) | 1080p, max 4K | Yes | First + last frame | $2.03 | $4.06 | $0.406 | [Try](https://www.trezalabs.com/models/flux-3-video) |
 | Seedance 2.0 | ByteDance | 4 to 15 s | 21:9 to 9:21 (7) | 720p, max 4K | Yes | First + last frame, references | $1.12 | $2.24 | $0.224 | [Try](https://www.trezalabs.com/models/seedance-2-0) |
 | Seedance 2.0 Fast | ByteDance | 4 to 15 s | 21:9 to 9:21 (7) | 720p | Yes | First + last frame, references | $0.86 | $1.72 | $0.172 | [Try](https://www.trezalabs.com/models/seedance-2-0-fast) |
