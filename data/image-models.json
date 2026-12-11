@@ -1,6 +1,6 @@
 {
   "kind": "image",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "currency": "USD",
   "source": "https://www.trezalabs.com/models",
   "license": "CC-BY-4.0",
@@ -466,8 +466,8 @@
       "treza_page": "https://www.trezalabs.com/models/nano-banana-3",
       "aspect_ratios": ["8:1", "4:1", "21:9", "16:9", "3:2", "4:3", "5:4", "1:1", "4:5", "3:4", "2:3", "9:16", "1:4", "1:8"],
       "aspect_ratio_auto": false,
-      "resolutions": ["1K", "2K", "4K"],
-      "max_resolution": "4K",
+      "resolutions": ["1K", "2K", "4K", "8K"],
+      "max_resolution": "8K",
       "quality_options": [],
       "text_to_image": true,
       "reference_images": true,
@@ -478,7 +478,8 @@
         "by_resolution": {
           "1K": 0.05,
           "2K": 0.07,
-          "4K": 0.16
+          "4K": 0.16,
+          "8K": 0.48
         },
         "by_quality": null,
         "by_aspect_ratio": null,

@@ -1,6 +1,6 @@
 {
   "kind": "video",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "currency": "USD",
   "source": "https://www.trezalabs.com/models",
   "license": "CC-BY-4.0",
@@ -975,7 +975,7 @@
       "resolutions": ["720p", "1080p"],
       "default_resolution": "720p",
       "max_resolution": "1080p",
-      "audio": "none",
+      "audio": "always",
       "text_to_video": true,
       "first_frame": true,
       "last_frame": true,
