@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-15: 31 video models and 72 image models.
+Updated 2026-12-17: 32 video models and 73 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -38,6 +38,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Kling 4.0 Flash | Kuaishou | 3 to 20 s | 21:9 to 9:16 (4) | 720p | No | First frame | $0.66 | $1.32 | $0.132 | [Try](https://www.trezalabs.com/models/kling-4-0-flash) |
 | LTX-2.3 Fast | Lightricks | 6 to 20 s, every 2 | 16:9, 9:16 | 1080p, max 4K | Yes | First + last frame | $0.50 (6 s) | $0.84 | $0.084 | [Try](https://www.trezalabs.com/models/ltx-2-3-fast) |
 | LTX-2.5 Fast | Lightricks | 6 to 20 s, every 2 | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $0.76 (6 s) | $1.26 | $0.126 | [Try](https://www.trezalabs.com/models/ltx-2-5-fast) |
+| Muse Video 2 | Meta | 4 to 30 s | 21:9 to 9:16 (6) | 720p | Yes | References | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/muse-video-2) |
 | Hailuo 2.3 | MiniMax | 6, 10 s | 16:9 | 1080p | No | First frame | $0.76 (6 s) | $1.26 | $0.126 | [Try](https://www.trezalabs.com/models/hailuo-2-3) |
 | Hailuo 3 | MiniMax | 5 to 15 s | 21:9 to 9:16 (6) | 768p, max 4K | Always on | No | $0.42 | $0.84 | $0.084 | [Try](https://www.trezalabs.com/models/hailuo-3) |
 | Hailuo 3 Max | MiniMax | 5 to 15 s | 21:9 to 9:16 (6) | 768p | No | First + last frame | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/hailuo-3-max) |
@@ -79,12 +80,13 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Krea 2 Medium | Krea | 2.35:1 to 9:16 (9) | 1K | Up to 1 | $0.04 | — | — |
 | Krea 2 Medium Turbo | Krea | 2.35:1 to 9:16 (9) | 1K | Up to 1 | $0.02 | — | — |
 | Muse Image | Meta | 8:1 to 1:8 (27) | — | Up to 10 | $0.01 | — | [Try](https://www.trezalabs.com/models/muse-image) |
+| Muse Image 2 | Meta | 8:1 to 1:8 (27) | — | Up to 10 | $0.01 | — | [Try](https://www.trezalabs.com/models/muse-image-2) |
 | MAI-Image-2.5 | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.07 | — | — |
 | MAI-Image-2.5 Pro | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.16 | — | — |
-| MAI-Image-2.6 | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 5 | $0.06 | — | [Try](https://www.trezalabs.com/models/mai-image-2-6) |
-| MAI-Image-2.6 Flash | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 5 | $0.03 | — | — |
-| MAI-Image-2.7 | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 5 | $0.05 | — | [Try](https://www.trezalabs.com/models/mai-image-2-7) |
-| MAI-Image-2.7 Flash | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 5 | $0.02 | — | — |
+| MAI-Image-2.6 | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.06 | — | [Try](https://www.trezalabs.com/models/mai-image-2-6) |
+| MAI-Image-2.6 Flash | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.03 | — | — |
+| MAI-Image-2.7 | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.05 | — | [Try](https://www.trezalabs.com/models/mai-image-2-7) |
+| MAI-Image-2.7 Flash | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.02 | — | — |
 | MiniMax H3 Image | MiniMax | 3:1 to 1:3 (23), auto | 4K | Up to 16 | $0.10 | $0.03 to $0.10 | [Try](https://www.trezalabs.com/models/minimax-h3-image) |
 | MiniMax H3 Image Highspeed | MiniMax | 3:1 to 1:3 (23), auto | 4K | Up to 16 | $0.19 | $0.06 to $0.19 | — |
 | GPT Image 1 | OpenAI | 3:2, 1:1, 2:3, auto | — | Up to 16 | $0.35 | $0.03 to $0.35 | — |
@@ -126,7 +128,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Riverflow V2.6 Pro | Sourceful | 21:9 to 9:16 (10), auto | 4K | Up to 10 | $0.25 | $0.22 to $0.28 | [Try](https://www.trezalabs.com/models/riverflow-2-6-pro) |
 | Hy Image 3.5 Preview | Tencent | 4:1 to 1:4 (13) | 4K | Up to 20 | $0.03 | $0.03 to $0.04 | [Try](https://www.trezalabs.com/models/hy-image-3-5) |
 | HY-World 2.1 Panorama | Tencent | — | — | No | $1.08 | — | [Try](https://www.trezalabs.com/models/hy-world-2-1-panorama) |
-| Grok Imagine Image 2.0 | xAI | 5:2 to 9:20 (15), auto | 2K | Up to 5 | $0.08 | $0.08 to $0.11 | [Try](https://www.trezalabs.com/models/grok-imagine-image-2-0) |
+| Grok Imagine Image 2.0 | xAI | 20:9 to 9:20 (13), auto | 2K | Up to 5 | $0.08 | $0.08 to $0.11 | [Try](https://www.trezalabs.com/models/grok-imagine-image-2-0) |
 <!-- image-models:end -->
 
 ## Use the data
