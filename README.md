@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-17: 32 video models and 73 image models.
+Updated 2026-12-18: 32 video models and 73 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -18,7 +18,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | HappyHorse 1.0 | Alibaba | 3 to 15 s | 21:9 to 9:21 (7) | 1080p | Yes | First frame, references | $1.19 | $2.38 | $0.238, 5 s min | — |
 | HappyHorse 1.1 | Alibaba | 3 to 15 s | 21:9 to 9:21 (7) | 1080p | Yes | First frame, references | $0.91 | $1.82 | $0.182, 5 s min | [Try](https://www.trezalabs.com/models/happyhorse-1-1) |
 | HappyWan | Alibaba | 2 to 45 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame, references | $1.40 | $2.80 | $0.280 | [Try](https://www.trezalabs.com/models/happywan) |
-| HappyWan Prime | Alibaba | 2 to 45 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame, references | $1.96 | $3.92 | $0.392 | — |
+| HappyWan Prime | Alibaba | 2 to 45 s | 21:9 to 9:16 (6) | 1080p, max 4K | Yes | First + last frame, references | $1.96 | $3.92 | $0.392 | — |
 | Wan 3.0 | Alibaba | 2 to 30 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame | $1.40 | $2.80 | $0.280 | [Try](https://www.trezalabs.com/models/wan-3-0) |
 | Wan 3.0 Prime | Alibaba | 2 to 30 s | 21:9 to 9:16 (6) | 1080p | Yes | First + last frame | $1.96 | $3.92 | $0.392, 5 s min | — |
 | FLUX 3.1 Video | Black Forest Labs | 5 to 20 s | 21:9 to 9:21 (8) | 720p, max 4K | Yes | First frame, references | $0.91 | $1.82 | $0.182 | [Try](https://www.trezalabs.com/models/flux-3-1-video) |
@@ -57,7 +57,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Model | Vendor | Aspect ratios | Max size | Reference images | Per image | Range by setting | Link |
 | --- | --- | --- | --- | --- | --: | --: | --- |
 | FLUX 3 Image Klein | Black Forest Labs | 21:9 to 9:21 (15), auto | 4K | Up to 10 | $0.01 | $0.01 to $0.05 | [Try](https://www.trezalabs.com/models/flux-3-image-klein) |
-| FLUX 3.1 Image | Black Forest Labs | 21:9 to 9:21 (15), auto | 4K | Up to 10 | $0.02 | $0.02 to $0.20 | [Try](https://www.trezalabs.com/models/flux-3-1-image) |
+| FLUX 3.1 Image | Black Forest Labs | 21:9 to 9:21 (15), auto | 4K | Up to 10 | $0.03 | $0.03 to $0.29 | [Try](https://www.trezalabs.com/models/flux-3-1-image) |
 | FLUX.2 Flex | Black Forest Labs | 21:9 to 9:16 (8), auto | — | Up to 8 | $0.28 | $0.14 to $0.28 | [Try](https://www.trezalabs.com/models/flux-2-flex) |
 | FLUX.2 Klein 4B | Black Forest Labs | 21:9 to 9:16 (8), auto | — | Up to 4 | $0.02 | — | [Try](https://www.trezalabs.com/models/flux-2-klein) |
 | FLUX.2 Max | Black Forest Labs | 21:9 to 9:16 (8), auto | — | Up to 8 | $0.22 | $0.14 to $0.22 | [Try](https://www.trezalabs.com/models/flux-2-max) |
