@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-18: 32 video models and 73 image models.
+Updated 2026-12-19: 33 video models and 73 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -28,6 +28,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Seedance 2.0 Mini | ByteDance | 4 to 15 s | 21:9 to 9:21 (7) | 720p | Yes | First frame, references | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/seedance-2-0-mini) |
 | Seedance 2.5 | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p, max 1080p | Yes | First + last frame, references | $1.64 | $3.29 | $0.329 | [Try](https://www.trezalabs.com/models/seedance-2-5) |
 | Seedance 2.5 Flash | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p | Yes | First + last frame, references | $1.07 | $2.14 | $0.214 | [Try](https://www.trezalabs.com/models/seedance-2-5-flash) |
+| Seedance 2.6 | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p, max 4K | Yes | First + last frame, references | $1.79 | $3.58 | $0.358 | [Try](https://www.trezalabs.com/models/seedance-2-6) |
 | Gemini Omni 1.1 Flash | Google | 3 to 10 s | 16:9, 9:16 | 720p, max 4K | Always on | First + last frame, references | $0.49 | $0.98 | $0.098 | [Try](https://www.trezalabs.com/models/gemini-omni-1-1-flash) |
 | Gemini Omni 1.2 Flash | Google | 3 to 15 s | 16:9, 9:16 | 720p, max 4K | Always on | First + last frame, references | $0.49 | $0.98 | $0.098 | [Try](https://www.trezalabs.com/models/gemini-omni-1-2-flash) |
 | Veo 3.1 | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $3.36 (6 s) | $4.48 (8 s) | $0.560 | [Try](https://www.trezalabs.com/models/veo-3-1) |
@@ -80,7 +81,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Krea 2 Medium | Krea | 2.35:1 to 9:16 (9) | 1K | Up to 1 | $0.04 | — | — |
 | Krea 2 Medium Turbo | Krea | 2.35:1 to 9:16 (9) | 1K | Up to 1 | $0.02 | — | — |
 | Muse Image | Meta | 8:1 to 1:8 (27) | — | Up to 10 | $0.01 | — | [Try](https://www.trezalabs.com/models/muse-image) |
-| Muse Image 2 | Meta | 8:1 to 1:8 (27) | — | Up to 10 | $0.01 | — | [Try](https://www.trezalabs.com/models/muse-image-2) |
+| Muse Image 2 | Meta | 4:1 to 1:4 (25) | 4K | Up to 10 | $0.01 | — | [Try](https://www.trezalabs.com/models/muse-image-2) |
 | MAI-Image-2.5 | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.07 | — | — |
 | MAI-Image-2.5 Pro | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.16 | — | — |
 | MAI-Image-2.6 | Microsoft | 16:9 to 9:16 (7), auto | — | Up to 1 | $0.06 | — | [Try](https://www.trezalabs.com/models/mai-image-2-6) |
