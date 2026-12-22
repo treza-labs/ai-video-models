@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-19: 33 video models and 73 image models.
+Updated 2026-12-22: 35 video models and 73 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -29,6 +29,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Seedance 2.5 | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p, max 1080p | Yes | First + last frame, references | $1.64 | $3.29 | $0.329 | [Try](https://www.trezalabs.com/models/seedance-2-5) |
 | Seedance 2.5 Flash | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p | Yes | First + last frame, references | $1.07 | $2.14 | $0.214 | [Try](https://www.trezalabs.com/models/seedance-2-5-flash) |
 | Seedance 2.6 | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p, max 4K | Yes | First + last frame, references | $1.79 | $3.58 | $0.358 | [Try](https://www.trezalabs.com/models/seedance-2-6) |
+| Seedance 2.6 Flash | ByteDance | 4 to 30 s | 21:9 to 9:16 (6) | 720p, max 1080p | Yes | First + last frame, references | $0.72 | $1.44 | $0.144 | [Try](https://www.trezalabs.com/models/seedance-2-6-flash) |
 | Gemini Omni 1.1 Flash | Google | 3 to 10 s | 16:9, 9:16 | 720p, max 4K | Always on | First + last frame, references | $0.49 | $0.98 | $0.098 | [Try](https://www.trezalabs.com/models/gemini-omni-1-1-flash) |
 | Gemini Omni 1.2 Flash | Google | 3 to 15 s | 16:9, 9:16 | 720p, max 4K | Always on | First + last frame, references | $0.49 | $0.98 | $0.098 | [Try](https://www.trezalabs.com/models/gemini-omni-1-2-flash) |
 | Veo 3.1 | Google | 4, 6, 8 s | 16:9, 9:16 | 720p, max 4K | Yes | First + last frame | $3.36 (6 s) | $4.48 (8 s) | $0.560 | [Try](https://www.trezalabs.com/models/veo-3-1) |
@@ -45,6 +46,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Hailuo 3 Max | MiniMax | 5 to 15 s | 21:9 to 9:16 (6) | 768p | No | First + last frame | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/hailuo-3-max) |
 | Runway Gen-4.5 | Runway | 2 to 10 s | 16:9, 9:16 | 720p | No | First frame | $0.84 | $1.68 | $0.168 | [Try](https://www.trezalabs.com/models/runway-gen-4-5) |
 | Mischief 1 | TBC | 3, 5 s | 16:9 | 480p, max 720p | No | Required: first frame | $0.03 | $0.03 (5 s) | $0.007 | [Try](https://www.trezalabs.com/models/mischief-1) |
+| Mischief 2 | TBC | 5, 10, 15 s | 16:9, 9:16 | 768p | Yes | First + last frame | $0.14 | $0.28 | $0.028 | [Try](https://www.trezalabs.com/models/mischief-2) |
 | Grok Imagine | xAI | 1 to 15 s | 5:2 to 9:16 (9) | 480p, max 720p | Yes | First frame, references | $0.35 | $0.70 | $0.070 | [Try](https://www.trezalabs.com/models/grok-imagine) |
 | Grok Imagine 1.5 | xAI | 1 to 15 s | 5:2 to 9:16 (9) | 480p, max 1080p | Yes | First + last frame, references | $0.56 | $1.12 | $0.112 | [Try](https://www.trezalabs.com/models/grok-imagine-1-5) |
 | Grok Imagine 1.5 Lite | xAI | 1 to 15 s | 5:2 to 9:16 (9) | 480p, max 1080p | Yes | First frame | $0.14 | $0.28 | $0.028 | [Try](https://www.trezalabs.com/models/grok-imagine-1-5-lite) |
