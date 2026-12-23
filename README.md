@@ -5,7 +5,7 @@ The AI video and image models you can run on [Treza](https://www.trezalabs.com),
 ![Treza demo](https://raw.githubusercontent.com/treza-labs/treza-labs/main/assets/treza-demo.gif)
 
 <!-- updated:start -->
-Updated 2026-12-22: 35 video models and 73 image models.
+Updated 2026-12-23: 35 video models and 74 image models.
 <!-- updated:end -->
 
 ## Video models
@@ -129,6 +129,7 @@ Clip prices are what a clip costs when you leave the resolution unset, with soun
 | Riverflow V2.5 Fast | Sourceful | 21:9 to 9:16 (8), auto | 2K | Up to 4 | $0.05 | $0.04 to $0.05 | — |
 | Riverflow V2.5 Pro | Sourceful | 21:9 to 9:16 (8), auto | 4K | Up to 10 | $0.41 | $0.35 to $0.46 | [Try](https://www.trezalabs.com/models/riverflow-2-5) |
 | Riverflow V2.6 Pro | Sourceful | 21:9 to 9:16 (10), auto | 4K | Up to 10 | $0.25 | $0.22 to $0.28 | [Try](https://www.trezalabs.com/models/riverflow-2-6-pro) |
+| Riverflow V2.7 Pro | Sourceful | 21:9 to 9:16 (10), auto | 4K | Up to 10 | $0.21 | $0.18 to $0.24 | [Try](https://www.trezalabs.com/models/riverflow-2-7-pro) |
 | Hy Image 3.5 Preview | Tencent | 4:1 to 1:4 (13) | 4K | Up to 20 | $0.03 | $0.03 to $0.04 | [Try](https://www.trezalabs.com/models/hy-image-3-5) |
 | HY-World 2.1 Panorama | Tencent | — | — | No | $1.08 | — | [Try](https://www.trezalabs.com/models/hy-world-2-1-panorama) |
 | Grok Imagine Image 2.0 | xAI | 20:9 to 9:20 (13), auto | 2K | Up to 5 | $0.08 | $0.08 to $0.11 | [Try](https://www.trezalabs.com/models/grok-imagine-image-2-0) |
